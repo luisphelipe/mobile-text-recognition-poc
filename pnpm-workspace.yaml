@@ -1,0 +1,2 @@
+patchedDependencies:
+  react-native-mlkit-ocr: patches/react-native-mlkit-ocr.patch

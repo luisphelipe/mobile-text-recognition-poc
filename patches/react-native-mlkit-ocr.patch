@@ -1,0 +1,21 @@
+diff --git a/android/build.gradle b/android/build.gradle
+index c2bcb6046661a788fd401b7bb088a13354efb153..2af50cdc7ff4d802ad2cba8c3ab9ca8ac236f94a 100644
+--- a/android/build.gradle
++++ b/android/build.gradle
+@@ -4,7 +4,7 @@ buildscript {
+ 
+   repositories {
+     google()
+-    jcenter()
++    mavenCentral()
+   }
+ 
+   dependencies {
+@@ -52,7 +52,6 @@ android {
+ 
+ repositories {
+   mavenCentral()
+-  jcenter()
+   google()
+ 
+   def found = false
